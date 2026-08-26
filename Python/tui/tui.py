@@ -57,7 +57,7 @@ def title(title, center=True, l=">", r="<", width=72):
 def progress_bar(x, s1="#", s2="-", width=72):
     
     width = width - 2 - 5 - 1
-    n = int(x*width)
+    n = int(round(x*width,0))
     sys.stdout.write("[")
     sys.stdout.write(f"{s1:s}"*n)
     sys.stdout.write(f"{s2:s}"*(width-n))
