@@ -1,0 +1,6 @@
+#/usr/bin/env bash
+# Must be in folder with the *.ttf files
+FONT_TTF=$1
+FONT_GROFF=$2
+fontforge -lang=ff -c 'Open("$FONT_TTF"); Generate("$FONT_GROFF.pfa"); Generate("$FONT_GROFF.afm");'
+afmtodit $FONT_GROFF.afm /usr/share/groff/current/font/devpdf/map/text.map $FONT_GROFF   
