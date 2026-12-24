@@ -1,0 +1,62 @@
+\documentclass[a4paper, 11pt]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{hyperref}
+\usepackage{noweb}
+
+\title{Test Literate Programming}
+\author{M. Skocic}
+\date{2026}
+
+\begin{document}
+\maketitle
+
+
+\section{Main Program}
+We calculate kinetic energy using the \texttt{calc\_energy} subroutine. 
+Notice that \texttt{noweave} will automatically cross-reference \texttt{mass}, 
+\texttt{vel}, and \texttt{calc\_energy} back to their definitions below.
+
+<<core.f90>>=
+program physics
+    implicit none
+    <<Variable declarations>>
+
+    mass = 10.0 ! mass of object
+    vel = 5.0
+    call calc_energy(mass, vel, ke)
+    print *, "Kinetic Energy:", ke
+
+contains
+<<Subroutines>>
+
+end program physics
+@
+
+\section{Definitions}
+First, we declare our state variables:
+
+<<Variable declarations>>=
+real :: mass, vel, ke
+@ %def mass vel ke
+
+Next, we define the subroutine that performs the calculation:
+
+<<Subroutines>>=
+subroutine calc_energy(m, v, energy)
+    real, intent(in) :: m, v
+    real, intent(out) :: energy
+    energy = 0.5 * m * v**2
+end subroutine calc_energy
+@ %def calc_energy
+
+\section{Man page}
+
+<<core.1>>=
+.SH NAME
+ph \- test physics
+@ %def calc_energy 
+
+\section{Index}
+\nowebindex
+\end{document}
+

@@ -1,0 +1,54 @@
+troff:<standard input>:30: error: numeric expression containing character 'c' is invalid
+troff:<standard input>:36: warning: cannot select font 'CW' [-w font]
+troff:<standard input>:44: warning: ignoring a space on input line after output line continuation escape sequence [-w syntax]
+troff:<standard input>:44: warning: ignoring a space on input line after output line continuation escape sequence [-w syntax]
+troff:<standard input>:44: warning: ignoring a space on input line after output line continuation escape sequence [-w syntax]
+troff:<standard input>:54: warning: ignoring a space on input line after output line continuation escape sequence [-w syntax]
+troff:<standard input>:54: warning: ignoring a space on input line after output line continuation escape sequence [-w syntax]
+troff:<standard input>:54: warning: ignoring a space on input line after output line continuation escape sequence [-w syntax]
+troff:<standard input>:63: warning: cannot select font 'CW' [-w font]
+troff:<standard input>:63: warning: cannot select font 'CW' [-w font]
+troff:<standard input>:63: warning: cannot select font 'CW' [-w font]
+troff:<standard input>:63: warning: cannot select font 'CW' [-w font]
+###TAG### NW1Go8cT-3LXehi-1 1a 
+troff:<standard input>:68: error: numeric expression containing character 'c' is invalid
+troff:<standard input>:72: warning: cannot select font 'CW' [-w font]
+troff:<standard input>:89: warning: cannot select font 'CW' [-w font]
+troff:<standard input>:92: warning: cannot select font 'CW' [-w font]
+troff:<standard input>:95: warning: cannot select font 'CW' [-w font]
+###TAG### NW1Go8cT-3cKWJy-1 1b 
+troff:<standard input>:103: warning: cannot select font 'CW' [-w font]
+troff:<standard input>:126: warning: cannot select font 'CW' [-w font]
+###TAG### NW1Go8cT-34wugO-1 1c 
+###BEGINCHUNKS###
+###CHUNKBEGIN### core.f90
+###CHUNKDEFN### NW1Go8cT-3LXehi-1
+###CHUNKEND###
+###CHUNKBEGIN### Subroutines
+###CHUNKUSE### NW1Go8cT-3LXehi-1
+###CHUNKDEFN### NW1Go8cT-34wugO-1
+###CHUNKEND###
+###CHUNKBEGIN### Variable declarations
+###CHUNKUSE### NW1Go8cT-3LXehi-1
+###CHUNKDEFN### NW1Go8cT-3cKWJy-1
+###CHUNKEND###
+###ENDCHUNKS###
+###BEGININDEX###
+###ENTRYBEGIN### calc_energy
+###ENTRYUSE### NW1Go8cT-3LXehi-1
+###ENTRYDEFN### NW1Go8cT-34wugO-1
+###ENTRYEND###
+###ENTRYBEGIN### ke
+###ENTRYUSE### NW1Go8cT-3LXehi-1
+###ENTRYDEFN### NW1Go8cT-3cKWJy-1
+###ENTRYEND###
+###ENTRYBEGIN### mass
+###ENTRYUSE### NW1Go8cT-3LXehi-1
+###ENTRYDEFN### NW1Go8cT-3cKWJy-1
+###ENTRYEND###
+###ENTRYBEGIN### vel
+###ENTRYUSE### NW1Go8cT-3LXehi-1
+###ENTRYDEFN### NW1Go8cT-3cKWJy-1
+###ENTRYEND###
+###ENDINDEX###
+troff:<standard input>:164: error: numeric expression containing character 'c' is invalid
