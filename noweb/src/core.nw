@@ -51,6 +51,10 @@ end subroutine calc_energy
 
 \section{Man page}
 
+COmpute the effective capacitance from the CPE parameters. 
+3 methods are used for this conversion: surface, normal and peak angle.
+Depending on the values of p, the adequate formula is chose.
+
 <<core.1>>=
 .SH NAME
 ph \- test physics
